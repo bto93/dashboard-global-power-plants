@@ -1,6 +1,6 @@
 # Infraestructura Mundial de Generación Eléctrica — Dashboard Interactivo
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([URL_DE_TU_APP_EN_STREAMLIT])
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dashboard-global-power-plants-2xljs8xy2cuicpmxvj2urc.streamlit.app/)
 
 ## Descripción del Proyecto
 
@@ -12,7 +12,7 @@ La aplicación fue construida en Python con Streamlit e incorpora filtros dinám
 
 ## Enlace al Dashboard Publicado
 
-* **Dashboard interactivo en Streamlit Community Cloud:** [URL_DE_TU_APP_EN_STREAMLIT]
+* **Dashboard interactivo en Streamlit Community Cloud:** [https://dashboard-global-power-plants-2xljs8xy2cuicpmxvj2urc.streamlit.app/](https://dashboard-global-power-plants-2xljs8xy2cuicpmxvj2urc.streamlit.app/)
 
 ## Captura de Pantalla del Dashboard
 
@@ -31,5 +31,5 @@ Para reproducir este proyecto en un entorno local, ejecute los siguientes pasos 
 
 1. **Clonar el repositorio público:**
    ```bash
-   git clone [https://github.com/](https://github.com/)[TU_USUARIO_GITHUB]/[NOMBRE_DEL_REPOSITORIO].git
-   cd [NOMBRE_DEL_REPOSITORIO]
+   git clone [https://github.com/bto93/dashboard-global-power-plants.git](https://github.com/bto93/dashboard-global-power-plants.git)
+   cd dashboard-global-power-plants
